@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇大作战</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>贪吃蛇大作战网页版</h1>
+    </header>
+    <main class="game-wrapper">
+        <div class="game-container">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="game-overlay" id="gameOverlay">
+                <div class="title">SNAKE.IO</div>
+                <input type="text" id="playerName" placeholder="输入你的名字">
+                <button id="startButton">开始游戏</button>
+            </div>
+        </div>
+        <div class="side-panel">
+            <div class="controls">
+                <h3>速度控制</h3>
+                <button id="slowButton">慢速</button>
+                <button id="mediumButton">中速</button>
+                <button id="fastButton">快速</button>
+            </div>
+            <div class="score-window">
+                <h2>分数</h2>
+                <p>当前分数: <span id="currentScore">0</span></p>
+                <p>最高分: <span id="highScore">0</span></p>
+                <p>生命值: <span id="lives">❤️❤️❤️</span></p>
+            </div>
+            <div class="leaderboard-window">
+                <h2>排行榜</h2>
+                <ul id="leaderboard"></ul>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
