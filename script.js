@@ -93,10 +93,11 @@ function draw() {
     ctx.fill();
 
     // Draw food
-    ctx.fillStyle = 'blue'; // Food is a blue circle
-    ctx.beginPath();
-    ctx.arc(food.x * gridSize + gridSize / 2, food.y * gridSize + gridSize / 2, gridSize / 2, 0, 2 * Math.PI);
-    ctx.fill();
+    ctx.font = `${gridSize}px Arial`;
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('🐤', food.x * gridSize + gridSize / 2, food.y * gridSize + gridSize / 2);
+
 
     // Draw special food
     if (specialFood) {
